@@ -41,14 +41,14 @@ function Vision() {
                             <motion.div
                                 animate={{ y: [0, -10, 0] }}
                                 transition={{ duration: 4, repeat: Infinity }}
-                                className="absolute -bottom-8 -right-4 md:right-10 bg-white/90 backdrop-blur-md p-6 rounded-3xl shadow-2xl flex items-center gap-5 border border-white/50"
+                                className="absolute -bottom-8 -right-4 md:right-10 bg-white p-6 rounded-3xl shadow-xl flex items-center gap-5 border border-slate-100"
                             >
-                                <div className="bg-sky-700 p-4 rounded-2xl text-white shadow-lg shadow-sky-200">
+                                <div className="bg-[#0056a0] p-4 rounded-2xl text-white shadow-lg">
                                     <Award size={28} />
                                 </div>
                                 <div>
-                                    <p className="text-2xl font-black text-slate-900 leading-none">20+ Years</p>
-                                    <p className="text-[10px] uppercase tracking-[0.2em] font-bold text-sky-600 mt-1">Global Educational Trust</p>
+                                    <p className="text-2xl font-bold text-slate-900 leading-none">Session</p>
+                                    <p className="text-[10px] uppercase tracking-[0.2em] font-bold text-[#0056a0] mt-1">2026-27 Admissions</p>
                                 </div>
                             </motion.div>
                         </div>
@@ -62,19 +62,19 @@ function Vision() {
                         variants={fadeInUp}
                     >
                         <div className="flex items-center gap-3 mb-6">
-                            <Sparkles className="text-sky-700" size={20} />
-                            <span className="text-sky-700 font-black uppercase tracking-[0.3em] text-xs">Our Visionary Approach</span>
+                            <Sparkles className="text-[#0056a0]" size={20} />
+                            <span className="text-[#0056a0] font-bold uppercase tracking-[0.3em] text-xs">Our Visionary Approach</span>
                         </div>
 
-                        <h2 className="text-4xl lg:text-5xl font-black text-slate-900 mb-8 leading-[1.1]">
+                        <h2 className="text-4xl lg:text-5xl font-bold text-slate-900 mb-8 leading-[1.1]">
                             Creating Happy Learners <br />
-                            <span className="text-sky-700">Through Innovation</span>
+                            <span className="text-[#0056a0]">Through Innovation</span>
                         </h2>
 
-                        <p className="text-slate-600 text-lg leading-relaxed mb-10 border-l-4 border-sky-100 pl-8">
+                        <p className="text-slate-600 text-lg leading-relaxed mb-10 border-l-4 border-slate-100 pl-8">
                             We follow a <span className="text-slate-900 font-bold">"Child-First"</span> philosophy. Our curriculum is designed to spark curiosity,
                             encourage critical thinking, and build a strong moral foundation. We don't just
-                            teach; <span className="italic text-sky-600">we inspire the leaders of tomorrow.</span>
+                            teach; <span className="italic text-[#003366]">we inspire the leaders of tomorrow.</span>
                         </p>
 
                         {/* Checklist Grid for better scannability */}
@@ -90,8 +90,8 @@ function Vision() {
                                     whileHover={{ x: 5 }}
                                     className="flex items-center gap-4 group cursor-default"
                                 >
-                                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-sky-50 flex items-center justify-center group-hover:bg-sky-700 transition-colors duration-300">
-                                        <CheckCircle2 className="text-sky-700 group-hover:text-white transition-colors" size={18} />
+                                    <div className="flex-shrink-0 w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center group-hover:bg-[#0056a0] transition-colors duration-300">
+                                        <CheckCircle2 className="text-[#0056a0] group-hover:text-white transition-colors" size={18} />
                                     </div>
                                     <span className="font-bold text-slate-700 text-sm tracking-tight">{item}</span>
                                 </motion.div>
@@ -100,7 +100,7 @@ function Vision() {
 
                         {/* Action Button */}
                         <div className="mt-12">
-                            <button className="bg-slate-900 hover:bg-sky-600 text-white px-10 py-4 rounded-2xl font-black uppercase tracking-widest text-[11px] transition-all shadow-xl active:scale-95">
+                            <button className="bg-slate-900 hover:bg-[#0056a0] text-white px-10 py-4 rounded-2xl font-bold uppercase tracking-widest text-[11px] transition-all shadow-lg active:scale-95">
                                 Discover Our Strategy
                             </button>
                         </div>

@@ -10,7 +10,7 @@ import {
     HelpCircle,
     Download
 } from 'lucide-react';
-import Admission from './Admission';
+import AdmissionForm from '../components/AdmissionForm';
 
 const fadeInUp = {
     hidden: { opacity: 0, y: 30 },
@@ -21,31 +21,35 @@ const AdmissionPage = () => {
     return (
         <div className="bg-white">
             {/* --- PAGE HEADER --- */}
-            <section className="bg-sky-700 py-16 md:py-24 text-white relative overflow-hidden">
-                <div className="absolute inset-0 opacity-10">
-                    <img src="https://www.transparenttextures.com/patterns/cubes.png" alt="pattern" />
-                </div>
+            <section className="bg-[#0056a0] py-16 md:py-24 text-white relative overflow-hidden">
                 <div className="container mx-auto px-6 text-center relative z-10">
                     <motion.h4
                         initial={{ opacity: 0 }} animate={{ opacity: 1 }}
-                        className="text-[#c5a059] font-black uppercase tracking-[0.3em] md:tracking-[0.4em] text-[10px] md:text-sm mb-4"
+                        className="text-[#ffbf00] font-bold uppercase tracking-[0.3em] md:tracking-[0.4em] text-[10px] md:text-sm mb-4"
                     >
                         Admissions 2026-27
                     </motion.h4>
                     <motion.h1
                         initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
-                        className="text-3xl md:text-6xl font-bold italic leading-tight"
+                        className="text-3xl md:text-6xl font-bold leading-tight uppercase tracking-tight"
                     >
-                        Begin Your Child's <span className="text-[#c5a059] not-italic">Journey</span>
+                        Admissions Open <br />
+                        <span className="text-[#ffbf00]">NURSERY TO 8TH</span>
                     </motion.h1>
+                    <p className="mt-4 text-sm md:text-xl font-medium opacity-90 uppercase tracking-[0.2em]">"Where Every Colour Shines..."</p>
                 </div>
             </section>
 
             {/* --- THE ADMISSION STEPS (TIMELINE) --- */}
             <section className="py-16 md:py-24 container mx-auto px-6">
+                <div className="bg-amber-50 border-2 border-amber-200 rounded-[2.5rem] p-8 md:p-12 text-center mb-16 shadow-2xl shadow-amber-900/5">
+                    <h2 className="text-3xl md:text-5xl font-black text-slate-900 mb-4 tracking-tighter">ADMISSION FEES & <br className="md:hidden" /> SCHOOL KIT FREE!</h2>
+                    <p className="text-amber-700 font-bold uppercase tracking-widest text-xs md:text-sm">Knowledge • Character • Excellence</p>
+                </div>
+
                 <div className="text-center mb-12 md:mb-16">
-                    <h2 className="text-3xl md:text-4xl font-bold text-sky-700">The 4-Step Process</h2>
-                    <div className="h-1 w-16 md:w-20 bg-[#c5a059] mx-auto mt-4 rounded-full"></div>
+                    <h2 className="text-3xl md:text-4xl font-black text-slate-900 uppercase tracking-tight">The Academy Experience</h2>
+                    <p className="text-sky-600 font-bold uppercase tracking-widest text-[10px] mt-2">Expert Team from Indore & Ujjain</p>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
@@ -79,19 +83,21 @@ const AdmissionPage = () => {
             <section className="py-16 md:py-20 bg-slate-50">
                 <div className="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
                     <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp}>
-                        <h2 className="text-3xl md:text-4xl font-bold text-sky-700 mb-8 text-center lg:text-left">Documentation Required</h2>
-                        <div className="space-y-3 md:space-y-4">
+                        <h2 className="text-3xl md:text-4xl font-black text-slate-900 mb-8 text-center lg:text-left uppercase tracking-tight">Why Choose Us?</h2>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             {[
-                                "Original Birth Certificate of the child.",
-                                "Latest Progress Report from the previous school.",
-                                "Transfer Certificate (TC) from the previous school.",
-                                "6 Passport-sized photographs of the child.",
-                                "Aadhar Card copies of Child and Parents.",
-                                "Vaccination/Medical fitness certificate."
+                                "Run by a Renowned Education Society (ENSE)",
+                                "Quality & Value Based Education",
+                                "Experienced, Trained & Dedicated Teachers",
+                                "Modern Academic & Learning Environment",
+                                "Affordable Fees Structure",
+                                "Expert Team from Indore & Ujjain",
+                                "School Based On CBSE Curriculum",
+                                "English Medium Education"
                             ].map((doc, i) => (
-                                <div key={i} className="flex items-start gap-4 bg-white p-4 rounded-xl shadow-sm border-l-4 border-[#c5a059]">
-                                    <FileText className="text-sky-700 shrink-0 mt-0.5" size={18} />
-                                    <span className="text-sm md:text-base text-slate-700 font-medium">{doc}</span>
+                                <div key={i} className="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-sm border border-slate-100 group hover:border-sky-500 transition-all">
+                                    <CheckCircle className="text-sky-600 shrink-0 group-hover:scale-110 transition-transform" size={20} />
+                                    <span className="text-[13px] text-slate-700 font-bold uppercase tracking-tight">{doc}</span>
                                 </div>
                             ))}
                         </div>
@@ -113,15 +119,14 @@ const AdmissionPage = () => {
             </section>
 
             {/* --- ADMISSION FORM SECTION --- */}
-            <section id="apply-now" className="py-16 md:py-24 bg-white">
+            <section id="apply-form" className="py-16 md:py-24 bg-white scroll-mt-24">
                 <div className="container mx-auto px-4 md:px-6">
                     <div className="text-center mb-10 md:mb-12">
-                        <h2 className="text-3xl md:text-4xl font-bold text-sky-700">Online Enquiry Form</h2>
-                        <p className="text-sm md:text-base text-slate-500 mt-2">Fill the form below and our counselor will call you back.</p>
+                        <h2 className="text-2xl md:text-3xl font-black text-slate-900 tracking-tight uppercase">Online Enquiry Form</h2>
+                        <p className="text-sm md:text-base text-slate-500 mt-2 font-medium">Fill the form below and our counselor will call you back.</p>
                     </div>
-                    {/* Ensure Admission component itself is responsive */}
-                    <div className="max-w-5xl mx-auto">
-                        <Admission />
+                    <div className="max-w-4xl mx-auto">
+                        <AdmissionForm />
                     </div>
                 </div>
             </section>

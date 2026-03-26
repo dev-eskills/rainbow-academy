@@ -14,6 +14,8 @@ import NotFound from './pages/NotFound'
 import Admission from './pages/Admission'
 import AdmissionPage from './pages/AdmissionPage'
 import CampusLife from './pages/CampusLife'
+import PrincipalMessage from './pages/PrincipalMessage'
+import DirectorMessage from './pages/DirectorMessage'
 
 function App() {
   return (
@@ -21,6 +23,8 @@ function App() {
       <Route element={<Layout />}>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
+        <Route path="/principal-message" element={<PrincipalMessage />} />
+        <Route path="/director-message" element={<DirectorMessage />} />
         <Route path="/academics" element={<Academics />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/mandatory-disclosure" element={<MandatoryDisclosure />} />

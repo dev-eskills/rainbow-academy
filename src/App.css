@@ -1,10 +1,35 @@
+@theme {
+  --color-brand-blue: #0056a0;
+  --color-brand-gold: #ffbf00;
+  --color-brand-navy: #003366;
+}
+
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@400;600;700;800&display=swap');
+
+:root {
+  --brand-blue: #0056a0;
+  --brand-gold: #ffbf00;
+  --brand-navy: #003366;
+}
 
 html,
 body {
   height: 100%;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Sora', sans-serif;
 }
 
 body {
   margin: 0;
+  background-color: #f8fafc;
+}
+
+/* Simple, non-fancy utility for clean sections */
+.section-clean {
+  @apply py-16 md:py-24 bg-white;
 }

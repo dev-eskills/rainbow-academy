@@ -1,9 +1,12 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Lightbulb, Target, BookOpen, GraduationCap, Users, ShieldCheck, Sparkles } from 'lucide-react';
+import { Lightbulb, Target, Sparkles, ArrowRight } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 import { services } from '../mock-data/services';
 
 const AboutSection = () => {
+    const navigate = useNavigate();
+    
     // Animation Variants
     const containerVariants = {
         hidden: { opacity: 0 },
@@ -45,12 +48,12 @@ const AboutSection = () => {
                     className="text-center mb-20"
                 >
                     <motion.div variants={fadeInUp} className="flex items-center justify-center gap-2 mb-4">
-                        <Sparkles size={16} className="text-sky-500" />
-                        <h4 className="text-sky-600 font-black uppercase tracking-[0.4em] text-[10px]">Indore's Premier Academy</h4>
+                        <Sparkles size={16} className="text-[#0056a0]" />
+                        <h4 className="text-[#0056a0] font-bold uppercase tracking-[0.4em] text-[10px]">Indore's Premier Academy</h4>
                     </motion.div>
-                    <motion.h2 variants={fadeInUp} className="text-4xl md:text-6xl font-black text-slate-900 leading-none tracking-tighter">
+                    <motion.h2 variants={fadeInUp} className="text-4xl md:text-6xl font-bold text-slate-900 leading-none tracking-tighter">
                         Nurturing Excellence, <br />
-                        <span className="text-sky-500 italic">Inspiring Futures.</span>
+                        <span className="text-[#0056a0]">Inspiring Futures.</span>
                     </motion.h2>
                 </motion.div>
 
@@ -63,39 +66,48 @@ const AboutSection = () => {
                         variants={containerVariants}
                         className="w-full lg:w-3/5"
                     >
-                        <motion.h3 variants={fadeInUp} className="text-2xl md:text-3xl font-black text-slate-800 mb-8 leading-tight">
+                        <motion.h3 variants={fadeInUp} className="text-2xl md:text-3xl font-bold text-slate-800 mb-8 leading-tight">
                             Welcome to the New <br />Era of Learning.
                         </motion.h3>
                         <motion.p variants={fadeInUp} className="text-slate-500 text-lg leading-relaxed mb-8 font-medium">
-                            At <span className="text-slate-900 font-bold">Rainbow International School</span>, we are committed to providing a holistic educational experience that integrates traditional values with global technological standards.
+                            At <span className="text-slate-900 font-bold">Rainbow International Academy</span>, we are committed to providing a holistic educational experience that integrates traditional values with global technological standards.
                         </motion.p>
 
                         {/* Vision & Mission Cards */}
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                             <motion.div
                                 variants={fadeInUp}
-                                whileHover={{ scale: 1.02 }}
-                                className="p-3 bg-sky-50 rounded-[2.5rem] border border-sky-100 shadow-xl shadow-sky-100/20"
+                                whileHover={{ y: -5 }}
+                                className="p-8 bg-slate-50 rounded-[2.5rem] border border-slate-100"
                             >
-                                <div className="w-12 h-12 bg-white rounded-2xl flex items-center justify-center mb-6 shadow-sm text-sky-600">
+                                <div className="w-12 h-12 bg-white rounded-2xl flex items-center justify-center mb-6 shadow-sm text-[#0056a0]">
                                     <Target size={24} />
                                 </div>
-                                <h4 className="font-black text-sky-700 uppercase tracking-widest text-xs mb-3">Our Mission</h4>
-                                <p className="text-sm text-sky-700 leading-relaxed font-medium">To provide quality education that fosters intellectual curiosity and social responsibility.</p>
+                                <h4 className="font-bold text-[#0056a0] uppercase tracking-widest text-xs mb-3">Our Mission</h4>
+                                <p className="text-sm text-slate-600 leading-relaxed font-medium">To provide quality education that fosters intellectual curiosity and social responsibility.</p>
                             </motion.div>
 
                             <motion.div
                                 variants={fadeInUp}
-                                whileHover={{ scale: 1.02 }}
-                                className="p-8 bg-sky-700 rounded-[2.5rem] text-white shadow-2xl"
+                                whileHover={{ y: -5 }}
+                                className="p-8 bg-[#0056a0] rounded-[2.5rem] text-white shadow-xl"
                             >
-                                <div className="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center mb-6 text-sky-100">
+                                <div className="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center mb-6 text-white">
                                     <Lightbulb size={24} />
                                 </div>
-                                <h4 className="font-black text-sky-100 uppercase tracking-widest text-xs mb-3">Our Vision</h4>
-                                <p className="text-sm text-slate-300 leading-relaxed font-medium">To be a leading global institution recognized for creating the innovators of tomorrow.</p>
+                                <h4 className="font-bold text-[#ffbf00] uppercase tracking-widest text-xs mb-3">Our Vision</h4>
+                                <p className="text-sm text-white/90 leading-relaxed font-medium">To be a leading global institution recognized for creating the innovators of tomorrow.</p>
                             </motion.div>
                         </div>
+                        
+                        {/* Action Button */}
+                        <motion.button
+                            variants={fadeInUp}
+                            onClick={() => navigate("/about")}
+                            className="mt-10 bg-slate-900 hover:bg-[#0056a0] text-white px-10 py-5 rounded-2xl font-bold uppercase tracking-widest text-[10px] transition-all shadow-xl active:scale-95 flex items-center gap-3"
+                        >
+                            Learn More About Us <ArrowRight size={16} />
+                        </motion.button>
                     </motion.div>
 
                     {/* Animated Image Frame */}
@@ -106,12 +118,12 @@ const AboutSection = () => {
                         variants={imageVariants}
                         className="w-full lg:w-2/5 relative"
                     >
-                        <div className="absolute inset-0 bg-sky-500 rounded-[3rem] translate-x-4 translate-y-4 -z-10 opacity-20 blur-sm" />
-                        <div className="relative rounded-[3rem] overflow-hidden border-[12px] border-white shadow-2xl">
+                        <div className="absolute inset-0 bg-[#0056a0] rounded-[3rem] translate-x-4 translate-y-4 -z-10 opacity-10" />
+                        <div className="relative rounded-[3rem] overflow-hidden border-8 border-white shadow-xl">
                             <img
                                 src="https://i.pinimg.com/736x/d1/18/66/d11866060740b0a32b219dc3581caaeb.jpg"
                                 alt="School Campus"
-                                className="w-full h-[550px] object-cover hover:scale-105 transition-transform duration-1000"
+                                className="w-full h-[550px] object-cover transition-transform duration-1000"
                             />
                         </div>
                     </motion.div>
@@ -131,12 +143,12 @@ const AboutSection = () => {
                                 key={index}
                                 variants={fadeInUp}
                                 whileHover={{ y: -15 }}
-                                className="group p-10 rounded-[3rem] bg-white border border-slate-50 hover:shadow-2xl hover:shadow-sky-100 transition-all duration-500"
+                                className="group p-10 rounded-[3rem] bg-white border border-slate-50 hover:shadow-2xl hover:shadow-[#0056a0]/10 transition-all duration-500"
                             >
-                                <div className="w-20 h-20 bg-sky-50 text-sky-600 rounded-[2rem] flex items-center justify-center mb-8 group-hover:bg-sky-500 group-hover:text-white transition-all duration-500 shadow-sm">
+                                <div className="w-20 h-20 bg-slate-50 text-[#0056a0] rounded-[2rem] flex items-center justify-center mb-8 group-hover:bg-[#0056a0] group-hover:text-white transition-all duration-500 shadow-sm">
                                     {React.cloneElement(service.icon, { size: 32 })}
                                 </div>
-                                <h5 className="text-2xl font-black text-slate-900 mb-4 tracking-tight">{service.title}</h5>
+                                <h5 className="text-2xl font-bold text-slate-900 mb-4 tracking-tight">{service.title}</h5>
                                 <p className="text-slate-500 text-sm leading-relaxed font-medium">{service.desc}</p>
                             </motion.div>
                         ))}

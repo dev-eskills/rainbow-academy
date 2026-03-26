@@ -25,7 +25,7 @@ const Home = () => {
       <Stats/>
       <LearningSection/>
       <Vision/>
-      <BuzzSection />
+      {/* <BuzzSection /> */}
       <Curriculum />
       <Wellbeing />
       <Gallery/>
